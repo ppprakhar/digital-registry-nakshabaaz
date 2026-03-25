@@ -1,5 +1,3 @@
-import React from 'react';
-
 interface ScaleFooterProps {
   scale: string;
   area: {
@@ -8,6 +6,6 @@ interface ScaleFooterProps {
   };
 }
 
-export function ScaleFooter({ scale, area }: ScaleFooterProps) {
+export function ScaleFooter(_props: ScaleFooterProps) {
   return null;
 }
