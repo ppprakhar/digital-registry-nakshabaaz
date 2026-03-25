@@ -1,0 +1,101 @@
+{
+    "app_title": "डिजिटल नक्शाबाज़",
+    "headings": {
+        "property_details": "सम्पत्ति का विवरण",
+        "dimensions": "नाप (फुट में)",
+        "boundaries": "चौहद्दी (पड़ोसी)",
+        "preview": "नक्शा नजरी (प्रस्तावित सम्पत्ति)",
+        "draftsman_info": "नक्शेबाज़ का विवरण",
+        "area_details": "क्षेत्रफल विवरण",
+        "signature_section": "हस्ताक्षर",
+        "print_section": "प्रिंट"
+    },
+    "fields": {
+        "buyer": "क्रेता का नाम",
+        "seller": "विक्रेता का नाम",
+        "khasra_no": "खसरा/प्लॉट संख्या",
+        "location": "ग्राम/वार्ड/मोहल्ला",
+        "north_len": "उत्तर की लंबाई",
+        "south_len": "दक्षिण की लंबाई",
+        "east_width": "पूर्व की चौड़ाई",
+        "west_width": "पश्चिम की चौड़ाई",
+        "north_boundary": "उत्तर में कौन है?",
+        "south_boundary": "दक्षिण में कौन है?",
+        "east_boundary": "पूर्व में कौन है?",
+        "west_boundary": "पश्चिम में कौन है?",
+        "draftsman_name": "नक्शेबाज़ का नाम",
+        "draftsman_mobile": "मोबाइल नंबर",
+        "draftsman_license": "लाइसेंस नंबर"
+    },
+    "placeholders": {
+        "buyer": "उदाहरण: राम कुमार",
+        "seller": "उदाहरण: श्याम लाल",
+        "khasra_no": "उदाहरण: 124/2",
+        "location": "उदाहरण: ग्राम सोनपुर / वार्ड 12",
+        "north_len": "फुट में दर्ज करें",
+        "south_len": "फुट में दर्ज करें",
+        "east_width": "फुट में दर्ज करें",
+        "west_width": "फुट में दर्ज करें",
+        "north_boundary": "उदाहरण: रास्ता / सड़क",
+        "south_boundary": "उदाहरण: सुरेश का मकान",
+        "east_boundary": "उदाहरण: खाली प्लॉट",
+        "west_boundary": "उदाहरण: राजेश की भूमि",
+        "draftsman_name": "अपना नाम दर्ज करें",
+        "draftsman_mobile": "मोबाइल नंबर दर्ज करें",
+        "draftsman_license": "यदि उपलब्ध हो"
+    },
+    "labels": {
+        "buyer_prefix": "क्रेता",
+        "seller_prefix": "विक्रेता",
+        "khasra_prefix": "खसरा/प्लॉट संख्या",
+        "location_prefix": "स्थान",
+        "north_direction": "उत्तर",
+        "south_direction": "दक्षिण",
+        "east_direction": "पूर्व",
+        "west_direction": "पश्चिम",
+        "north_arrow": "उत्तर दिशा",
+        "estimated": "अनुमानित"
+    },
+    "map_labels": {
+        "area": "कुल क्षेत्रफल",
+        "sq_ft": "वर्ग फुट",
+        "sq_yard": "वर्ग गज",
+        "road": "रास्ता / सड़क",
+        "scale": "पैमाना",
+        "signature": "हस्ताक्षर नक्शेबाज़",
+        "north": "उत्तर",
+        "south": "दक्षिण",
+        "east": "पूर्व",
+        "west": "पश्चिम",
+        "footer_note": "यह नक्शा उपयोगकर्ता द्वारा दी गई जानकारी के आधार पर तैयार किया गया है।"
+    },
+    "settings": {
+        "title": "सेटिंग्स",
+        "save_profile": "नक्शेबाज़ विवरण सुरक्षित करें",
+        "saved_success": "सेटिंग्स सुरक्षित हो गईं",
+        "auto_saved": "ड्राफ्ट स्वतः सुरक्षित हो रहा है"
+    },
+    "messages": {
+        "draft_restored": "पिछला ड्राफ्ट पुनः लोड किया गया",
+        "draft_cleared": "नया नक्शा शुरू किया गया",
+        "signature_cleared": "हस्ताक्षर हटाया गया",
+        "nothing_to_print": "प्रिंट करने के लिए जानकारी भरें"
+    },
+    "buttons": {
+        "print": "नक्शा प्रिंट करें",
+        "save": "सेटिंग्स सुरक्षित करें",
+        "clear": "नया नक्शा",
+        "clear_signature": "हस्ताक्षर साफ करें",
+        "restore": "ड्राफ्ट वापस लाएँ"
+    },
+    "validation": {
+        "required": "यह फ़ील्ड आवश्यक है",
+        "numeric_only": "केवल संख्या दर्ज करें",
+        "invalid_mobile": "सही मोबाइल नंबर दर्ज करें",
+        "positive_number": "मान 0 से बड़ा होना चाहिए"
+    },
+    "disclaimers": {
+        "area_note": "क्षेत्रफल दर्ज की गई नाप के आधार पर अनुमानित है।",
+        "legal_note": "यह नक्शा दस्तावेज़ी सहायता हेतु है, आधिकारिक सर्वे प्रमाणपत्र नहीं।"
+    }
+}
