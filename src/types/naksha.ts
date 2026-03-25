@@ -46,6 +46,7 @@ export type HindiTerms = {
     fields: Record<string, string>;
     placeholders: Record<string, string>;
     labels: Record<string, string>;
+    units: Record<string, string>;
     map_labels: Record<string, string>;
     settings: Record<string, string>;
     messages: Record<string, string>;
