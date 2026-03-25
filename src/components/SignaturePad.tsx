@@ -1,4 +1,5 @@
-import React, { useRef, useEffect, useState } from "react";
+import { useRef, useEffect, useState } from "react";
+import type { MouseEvent, TouchEvent } from "react";
 import hindiTerms from "../data/hindi_terms.json";
 
 interface Props {
@@ -25,7 +26,7 @@ export default function SignaturePad({ value, onChange }: Props) {
     }
   }, []);
 
-  const getPos = (e: React.MouseEvent | React.TouchEvent) => {
+  const getPos = (e: MouseEvent | TouchEvent) => {
     const canvas = canvasRef.current!;
     const rect = canvas.getBoundingClientRect();
     const scaleX = canvas.width / rect.width;
@@ -43,7 +44,7 @@ export default function SignaturePad({ value, onChange }: Props) {
     };
   };
 
-  const startDraw = (e: React.MouseEvent | React.TouchEvent) => {
+  const startDraw = (e: MouseEvent | TouchEvent) => {
     e.preventDefault();
     const canvas = canvasRef.current!;
     const ctx = canvas.getContext("2d")!;
@@ -53,7 +54,7 @@ export default function SignaturePad({ value, onChange }: Props) {
     setIsDrawing(true);
   };
 
-  const draw = (e: React.MouseEvent | React.TouchEvent) => {
+  const draw = (e: MouseEvent | TouchEvent) => {
     e.preventDefault();
     if (!isDrawing) return;
     const canvas = canvasRef.current!;

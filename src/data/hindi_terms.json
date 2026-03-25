@@ -54,7 +54,16 @@
         "east_direction": "पूर्व",
         "west_direction": "पश्चिम",
         "north_arrow": "उत्तर दिशा",
-        "estimated": "अनुमानित"
+        "estimated": "अनुमानित",
+        "name_prefix": "नाम",
+        "mobile_prefix": "मोबाइल",
+        "license_prefix": "लाइसेंस",
+        "dash": "—"
+    },
+    "units": {
+        "foot": "फुट",
+        "inch": "इंच",
+        "one_inch_equals": "1 इंच ="
     },
     "map_labels": {
         "area": "कुल क्षेत्रफल",
