@@ -11,8 +11,9 @@ export function useNakshaCalculations(dimensions: Dimensions): CalculatedValues 
     const avgLength = (north + south) / 2;
     const avgWidth = (east + west) / 2;
     const areaSqFt = avgLength * avgWidth;
+    const areaSqMeter = areaSqFt * 0.092903;
     const areaSqYard = areaSqFt / 9;
 
-    return { areaSqFt, areaSqYard, avgLength, avgWidth };
+    return { areaSqFt, areaSqMeter, areaSqYard, avgLength, avgWidth };
   }, [dimensions]);
 }
